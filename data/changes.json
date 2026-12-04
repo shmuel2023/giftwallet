@@ -1,27 +1,23 @@
 {
- "at": "2026-12-02T21:27:35+00:00",
+ "at": "2026-12-04T01:00:29+00:00",
  "added": [
   {
-   "id": "buyme:17574264",
-   "name": "OLIVIA ESTILO"
+   "id": "buyme:17574755",
+   "name": "Getaway Sport"
   },
   {
-   "id": "buyme:17574714",
-   "name": "REEBOK"
+   "id": "buyme:17574707",
+   "name": "MAMA'S Brand"
   },
   {
-   "id": "buyme:17574697",
-   "name": "VOYE"
-  },
-  {
-   "id": "buyme:10917048",
-   "name": "מאפה נאמן"
+   "id": "buyme:17574710",
+   "name": "Mimo"
   }
  ],
  "removed": [
   {
-   "id": "buyme:17574741",
-   "name": "aztec"
+   "id": "buyme:10917048",
+   "name": "מאפה נאמן"
   }
  ]
 }
