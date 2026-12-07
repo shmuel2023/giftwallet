@@ -1,10 +1,12 @@
 {
- "updated_at": "2026-12-06T07:22:48+00:00",
+ "updated_at": "2026-12-07T07:57:28+00:00",
  "merchant_count": 1399,
  "per_card": {
   "buyme_all": 1379,
   "dreamcard": 20
  },
  "geocoded": 454,
- "failed_sources": []
+ "failed_sources": [
+  "buyme_all"
+ ]
 }
