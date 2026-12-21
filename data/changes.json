@@ -1,23 +1,195 @@
 {
- "at": "2026-12-04T01:00:29+00:00",
+ "at": "2026-12-21T05:26:59+00:00",
  "added": [
   {
-   "id": "buyme:17574755",
-   "name": "Getaway Sport"
+   "id": "buyme:17573624",
+   "name": "BLACK&WHITE"
   },
   {
-   "id": "buyme:17574707",
-   "name": "MAMA'S Brand"
+   "id": "buyme:17574764",
+   "name": "BREW BROTHERS"
   },
   {
-   "id": "buyme:17574710",
-   "name": "Mimo"
+   "id": "buyme:17574715",
+   "name": "BREW BROTHERS COFFEE"
+  },
+  {
+   "id": "buyme:17574724",
+   "name": "CREATA"
+  },
+  {
+   "id": "buyme:17574681",
+   "name": "Getaway Taste"
+  },
+  {
+   "id": "buyme:17574504",
+   "name": "INDIVIDUAL"
+  },
+  {
+   "id": "buyme:17574736",
+   "name": "Laifen"
+  },
+  {
+   "id": "buyme:17574749",
+   "name": "MARABU"
+  },
+  {
+   "id": "buyme:17574719",
+   "name": "OIG"
+  },
+  {
+   "id": "buyme:17574732",
+   "name": "Oneice Arena"
+  },
+  {
+   "id": "buyme:17574720",
+   "name": "Shufizoo"
+  },
+  {
+   "id": "buyme:17574733",
+   "name": "Silk'n"
+  },
+  {
+   "id": "buyme:17574739",
+   "name": "The other room"
+  },
+  {
+   "id": "buyme:17574786",
+   "name": "moment in sence"
+  },
+  {
+   "id": "buyme:17574729",
+   "name": "mona medical"
+  },
+  {
+   "id": "buyme:17574728",
+   "name": "noon"
+  },
+  {
+   "id": "buyme:17574725",
+   "name": "אורלנדו שעונים"
+  },
+  {
+   "id": "buyme:17574775",
+   "name": "ברברה"
+  },
+  {
+   "id": "buyme:17574751",
+   "name": "דיסנילנד פריז"
+  },
+  {
+   "id": "buyme:17574633",
+   "name": "דן פנורמה חיפה"
+  },
+  {
+   "id": "buyme:17574632",
+   "name": "דן פנורמה ירושלים"
+  },
+  {
+   "id": "buyme:17574631",
+   "name": "דן פנורמה תל אביב"
+  },
+  {
+   "id": "buyme:17574762",
+   "name": "טסים עם ה-BUYME שלכם"
+  },
+  {
+   "id": "buyme:17574750",
+   "name": "מונסטון- הכנת נרות"
+  },
+  {
+   "id": "buyme:17574635",
+   "name": "מלון דן ירושלים"
+  },
+  {
+   "id": "buyme:17574634",
+   "name": "מלון לינק תל אביב"
+  },
+  {
+   "id": "buyme:17574630",
+   "name": "מלון רות צפת"
+  },
+  {
+   "id": "buyme:17574734",
+   "name": "מעין אלמגור- מדריכת הנקה ודולה"
+  },
+  {
+   "id": "buyme:17574765",
+   "name": "נוליטה"
+  },
+  {
+   "id": "buyme:17574730",
+   "name": "נוסטלגיה"
+  },
+  {
+   "id": "buyme:17574753",
+   "name": "סטארבקס - במגוון מדינות נבחרות"
+  },
+  {
+   "id": "buyme:17574754",
+   "name": "ספורה - במגוון מדינות נבחרות"
+  },
+  {
+   "id": "buyme:17574752",
+   "name": "פריימרק - במגוון מדינות נבחרות"
+  },
+  {
+   "id": "buyme:17574675",
+   "name": "תיאטרון מסתורין"
+  },
+  {
+   "id": "buyme:17574738",
+   "name": "תמר ארזואן"
   }
  ],
  "removed": [
   {
-   "id": "buyme:10917048",
-   "name": "מאפה נאמן"
+   "id": "buyme:17573656",
+   "name": "Forever21"
+  },
+  {
+   "id": "buyme:17574231",
+   "name": "Roomi"
+  },
+  {
+   "id": "buyme:17574548",
+   "name": "SkyGini"
+  },
+  {
+   "id": "buyme:17574705",
+   "name": "SkyGini"
+  },
+  {
+   "id": "buyme:12144842",
+   "name": "TinyTap"
+  },
+  {
+   "id": "buyme:17574698",
+   "name": "הדרך החכמה לוולנס"
+  },
+  {
+   "id": "buyme:17574706",
+   "name": "הופכים BUYME לתרומה"
+  },
+  {
+   "id": "buyme:17574708",
+   "name": "הילה אבידן- סיורים קולינריים"
+  },
+  {
+   "id": "buyme:17574700",
+   "name": "הכסף שלך. העתיד שלך."
+  },
+  {
+   "id": "buyme:17574645",
+   "name": "טסים להופעות בחו\"ל"
+  },
+  {
+   "id": "buyme:17574704",
+   "name": "סוויטבוקס חנוכה"
+  },
+  {
+   "id": "buyme:17574702",
+   "name": "תכשיטי דנון"
   }
  ]
 }
