@@ -4040,47 +4040,6 @@
   "terms": "למימוש יש להציג את קוד ה-Gift Card באמצעות SMS/ מייל/ דף מודפס. לפרטים נוספים: 03-6544334"
  },
  {
-  "id": "buyme:17574435",
-  "card": "buyme_all",
-  "name": "Belago איטלקית באגם",
-  "brand_key": "belago איטלקית באגם",
-  "category": "מסעדות וקולינריה",
-  "subcategories": [
-   "מסעדות שף",
-   "מסעדות ומזון מהיר"
-  ],
-  "regions": [
-   "ת\"א והסביבה",
-   "מרכז"
-  ],
-  "search_terms": [
-   "מסעדת שף",
-   "איטלקית",
-   "מסעדה בראשון",
-   "פיצה",
-   "פסטה",
-   "בלגו",
-   "ckdu",
-   "קוקטילים",
-   "מסעדה איטלקית",
-   "ראשון לציון",
-   "thykeh,",
-   "מטבח איטלקי"
-  ],
-  "is_chain": false,
-  "online_redeem": false,
-  "address": "המאה ועשרים 4, ראשון לציון",
-  "lat": 31.9797548,
-  "lng": 34.7476658,
-  "phone": "035449977",
-  "website": "https://belago.co.il",
-  "branch_locator_url": null,
-  "reservation_url": "https://tabitisrael.co.il/online-reservations/create-reservation?step=search&orgId=62b4624119fdf453caf2d74b&locale=he-IL&source=website&type=future_reservation",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574435.jpg?v=1785330498",
-  "slogan": "מטבח איטלקי עכשווי באווירה ייחודית",
-  "terms": "כדי ליהנות מה-BUYME בבית העסק יש להציג את הקוד למימוש בקופה.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק"
- },
- {
   "id": "buyme:17573772",
   "card": "buyme_all",
   "name": "Biamba",
@@ -4276,7 +4235,7 @@
   "website": "https://www.binaandbino.com",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17573627.jpg?v=1791189025",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17573627.jpg?v=1798028745",
   "slogan": "מותג אופנה לתינוקות",
   "terms": "ניתן ליהנות מה-BUYME גם ברכישה אונליין באתר בית העסק וגם בחנויות.\nאיך נהנים מה-BUYME שלך ברכישות אונליין?\nנכנסים לאתר bina & bino ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על \"לתשלום באמצעות תווי קניה/כרטיס מתנה\".\nמזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים \"אישור/לתשלום\" ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nכדי ליהנות מה-BUYME בבית העסק יש להציג את הקוד למימוש בקופה.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק"
  },
@@ -5710,7 +5669,7 @@
   "website": "https://cicilya.co.il",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574622.jpg?v=1793547698",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574622.jpg?v=1798038362",
   "slogan": "מותג אופנה לנשים",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין בCICILYA\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר CICILYA ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על שלם עכשיו, תווי קניה- BUYME.\nמזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים אפשר להמשיך – ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!"
  },
@@ -11332,7 +11291,7 @@
   "card": "buyme_all",
   "name": "Getaway Explore",
   "brand_key": "getaway explore",
-  "category": null,
+  "category": "חוויות",
   "subcategories": [],
   "regions": [],
   "search_terms": [
@@ -11364,7 +11323,7 @@
   "website": "https://l.gourl.es/l/4719ef697430ef6bd0dc107cd9f9438e832c3504?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574680.jpg?v=1795712294",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574680.jpg?v=1798030726",
   "slogan": "סיורים וחוויות מסביב לעולם",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -11429,7 +11388,7 @@
   "website": "https://l.gourl.es/l/a8ebb1aa1013a055736b63bf235e5f44bf245826?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574620.jpg?v=1796812451",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574620.jpg?v=1798030473",
   "slogan": "ZARA, SEPHORA ועוד במגוון מדינות",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -11438,7 +11397,7 @@
   "card": "buyme_all",
   "name": "Getaway Live",
   "brand_key": "getaway live",
-  "category": null,
+  "category": "תרבות ופנאי",
   "subcategories": [],
   "regions": [],
   "search_terms": [
@@ -11477,7 +11436,7 @@
   "website": "https://l.gourl.es/l/3db84d9f0b3934f026a2d79e68df53aacc8e9172?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
   "branch_locator_url": null,
   "reservation_url": "https://l.gourl.es/l/3db84d9f0b3934f026a2d79e68df53aacc8e9172?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574678.jpg?v=1796895375",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574678.jpg?v=1798030622",
   "slogan": "ההופעות הגדולות בעולם",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -11525,7 +11484,7 @@
   "website": "https://l.gourl.es/l/0016a7981b9c44d2d4058e96da1ed91e60a6db37?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
   "branch_locator_url": null,
   "reservation_url": "https://l.gourl.es/l/0016a7981b9c44d2d4058e96da1ed91e60a6db37?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574679.jpg?v=1796896029",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574679.jpg?v=1798030676",
   "slogan": "מוזיאונים מסביב לעולם",
   "terms": "למימוש יש להציג את קוד השובר."
  },
@@ -11576,7 +11535,7 @@
   "website": "https://l.gourl.es/l/ea9bdd1e5aa1d6e20a06d60b08648aa68300fb7d?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
   "branch_locator_url": null,
   "reservation_url": "https://l.gourl.es/l/ea9bdd1e5aa1d6e20a06d60b08648aa68300fb7d?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574677.jpg?v=1796895248",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574677.jpg?v=1798030530",
   "slogan": "לגו דיסנילנד יוניברסל סטודיו ועוד",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -11586,9 +11545,7 @@
   "name": "Getaway Sport",
   "brand_key": "getaway sport",
   "category": "חוויות",
-  "subcategories": [
-   "חוויות משותפות"
-  ],
+  "subcategories": [],
   "regions": [],
   "search_terms": [
    "שופיגנ בחול",
@@ -11630,7 +11587,7 @@
   "website": "https://getaway.buyme.co.il/he/search/1?category_main=sports-events&subcategory=soccer",
   "branch_locator_url": null,
   "reservation_url": "https://getaway.buyme.co.il/he/search/1?category_main=sports-events&subcategory=soccer",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574755.jpg?v=1796896096",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574755.jpg?v=1798031050",
   "slogan": "אירועי ספורט מסביב לעולם",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -11678,7 +11635,7 @@
   "website": "https://l.gourl.es/l/6a1ea30399a76e647bd25a2c5b20226de9cb2621?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
   "branch_locator_url": null,
   "reservation_url": "https://l.gourl.es/l/6a1ea30399a76e647bd25a2c5b20226de9cb2621?w=bWljaGFsLnVAYnV5bWUuY28uaWw&u=5977410",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574681.jpg?v=1796901219",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574681.jpg?v=1798030797",
   "slogan": "חוויות קולינריות מסביב לעולם",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -11687,10 +11644,8 @@
   "card": "buyme_all",
   "name": "Getaway by BUYME",
   "brand_key": "getaway by buyme",
-  "category": "חוויות",
-  "subcategories": [
-   "חוויות משותפות"
-  ],
+  "category": null,
+  "subcategories": [],
   "regions": [],
   "search_terms": [
    "מותגי אופנה",
@@ -11741,7 +11696,6 @@
    "סטארבקס",
    "דיסנילנד פריז",
    "disney",
-   "טולי",
    "חול",
    "בחול",
    "בחו\"ל",
@@ -11760,7 +11714,7 @@
   "website": "https://getaway-vouchers.bridgify.travel/he",
   "branch_locator_url": null,
   "reservation_url": "https://getaway-vouchers.bridgify.travel/he",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574095.jpg?v=1797752614",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574095.jpg?v=1798030385",
   "slogan": "מותגי אופנה וחוויות בחו\"ל",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -20141,11 +20095,11 @@
   "address": "השלושה 3, תל אביב-יפו",
   "lat": 32.062145,
   "lng": 34.788845,
-  "phone": "03-5410000",
+  "phone": "0",
   "website": "https://missnori.com",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17573633.jpg?v=1795429080",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17573633.jpg?v=1798038579",
   "slogan": "מותג אופנה",
   "terms": "איך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר MISS NORI ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום ממלאים את פרטי השליחה ולוחצים על כפתור 'שלם עכשיו', בעמוד הבא יש ללחוץ על כפתור 'BUYME'\nמזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים 'לביצוע התשלום' – ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, ניתן להוסיף אמצעי תשלום נוסף, או/ו שוברים נוספים באותה הזמנה\nלפרטים נוספים ניתן ליצור קשר עם בית העסק\n*השובר ניתן למימוש גם בפטיט נורי - Petit Nori."
  },
@@ -26221,7 +26175,7 @@
   "website": "https://soraspa.co.il",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574252.jpg?v=1797946179",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574252.jpg?v=1798028523",
   "slogan": "ספא בתל אביב",
   "terms": "כדי ליהנות מה-BUYME בבית העסק יש להציג את הקוד למימוש בקופה.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק"
  },
@@ -31761,6 +31715,73 @@
   "terms": "יתן ליהנות מה-BUYME ברכישה אונליין VOYE.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר VOYE ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על שלם עכשיו, תווי קנייה, לוחצים על BUYME\nמזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים אפשר להמשיך- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!"
  },
  {
+  "id": "buyme:17574735",
+  "card": "buyme_all",
+  "name": "Vinoli",
+  "brand_key": "vinoli",
+  "category": "מסעדות וקולינריה",
+  "subcategories": [
+   "חנויות קולינריה ואלכוהול"
+  ],
+  "regions": [
+   "ת\"א והסביבה"
+  ],
+  "search_terms": [
+   "וינולי",
+   "vinoli",
+   "וינולי ייבוא ושיווק",
+   "וינולי יין",
+   "vinoli wine",
+   "חנות יין אונליין",
+   "חנות יין",
+   "יין",
+   "יינות",
+   "יין ארגנטינאי",
+   "יינות מארגנטינה",
+   "יין ממנדוסה",
+   "מנדוסה",
+   "ייבוא יין",
+   "יבוא יינות",
+   "יינות מיובאים",
+   "יינות איכותיים",
+   "מועדון יין",
+   "טעימות יין",
+   "אירועי טעימות יין",
+   "משלוח יין",
+   "יין עד הבית",
+   "קניית יין אונליין",
+   "יין במחיר הוגן",
+   "מחיר יין",
+   "online wine store",
+   "wine shop",
+   "wine",
+   "argentinian wine",
+   "mendoza wine",
+   "wine club",
+   "wine tasting",
+   "wine delivery",
+   "ויינולי",
+   "וינוליי",
+   "vinolli",
+   "vinoly",
+   "winoli",
+   "הןמםךן",
+   "uhbukh"
+  ],
+  "is_chain": false,
+  "online_redeem": true,
+  "address": null,
+  "lat": null,
+  "lng": null,
+  "phone": "058-4320990",
+  "website": "https://www.vinoli.co.il",
+  "branch_locator_url": null,
+  "reservation_url": null,
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574735.jpg?v=1798019059",
+  "slogan": "חנות יין אונליין",
+  "terms": "ניתן ליהנות מה-BUYME גם ברכישה אונליין באתר בית העסק וגם בבית העסק\nאיך נהנים מה-BUYME שלך ברכישות אונליין?\nנכנסים לאתר VINOLI בוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על תשלום בכרטסי אשראי ואמצעי תשלום נוספים ואז תווי קנייה ואז BUYME\nמזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים אפשר להמשיך- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!"
+ },
+ {
   "id": "buyme:17573518",
   "card": "buyme_all",
   "name": "Vintage Original",
@@ -32761,7 +32782,7 @@
   "website": "https://yoozit.co",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574295.jpg?v=1796729634",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574295.jpg?v=1798021790",
   "slogan": "מותג כלים רב פעמיים",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME ברכישות אונליין?\nנכנסים לאתר yooz ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על \"כרטיס אשראי / גיפט-קארד\", ואז על \"המשך\", בוחרים ב \"כרטיס BUYMR\", מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים \"הוספה\" ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!"
  },
@@ -33275,8 +33296,8 @@
   "website": "https://antonyoni.com/workshops/?v=88588bacf0da",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17573908.jpg?v=1790516561",
-  "slogan": "סדנאות כיפוף חוטי ברזל",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17573908.jpg?v=1798037401",
+  "slogan": "פיסול בחוט ברזל | ימי גיבוש, זוגות ומשפחה",
   "terms": "למימוש יש להציג את קוד ה-Gift Card באמצעות SMS/מייל/דף מודפס. לפרטים נוספים: 050-64772827."
  },
  {
@@ -41707,7 +41728,12 @@
    "disney",
    "disny",
    "dicny",
-   "dizny"
+   "dizny",
+   "חול",
+   "בחול",
+   "בחו\"ל",
+   "טסים",
+   "טיול"
   ],
   "is_chain": false,
   "online_redeem": true,
@@ -41718,7 +41744,7 @@
   "website": "https://getaway.buyme.co.il/he/attraction/df348573-862a-4cb5-be19-f2e2df221d1f/disneyland-paris-parks-admission-tickets",
   "branch_locator_url": null,
   "reservation_url": "https://getaway.buyme.co.il/he/attraction/df348573-862a-4cb5-be19-f2e2df221d1f/disneyland-paris-parks-admission-tickets",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574751.jpg?v=1796896065",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574751.jpg?v=1798030847",
   "slogan": "מבית BUYME GetAway",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -44436,7 +44462,7 @@
   "website": "https://koldanh.school",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574401.jpg?v=1797954728",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574401.jpg?v=1798016218",
   "slogan": "ייעוץ ואדריכלות פיננסית",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר הראל קולדן- אדריכלות פיננסית ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על Multipass -BUYME\nמזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים שליחת הזמנה– ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nלפרטים נוספים ניתן ליצור קשר עם בית העסק"
  },
@@ -48905,7 +48931,7 @@
   "website": "https://lapatissiere.co.il",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574176.jpg?v=1793533985",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574176.jpg?v=1798015311",
   "slogan": "קונדיטוריה ובית קפה",
   "terms": "למימוש יש להציג את קוד ה-Gift Card באמצעות SMS/מייל/דף מודפס. לפרטים נוספים: 02-560-6445."
  },
@@ -53381,7 +53407,7 @@
   "website": "https://jacobhotels.com",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17573581.jpg?v=1793887818",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17573581.jpg?v=1798035656",
   "slogan": "רשת מלונות בוטיק",
   "terms": "למימוש השובר וביצוע הזמנה יש להתקשר למרכז ההזמנות בטלפון 04-8866705."
  },
@@ -57601,7 +57627,7 @@
   "website": "https://www.metuka.co.il",
   "branch_locator_url": "https://www.metuka.co.il/%D7%A1%D7%A0%D7%99%D7%A4%D7%99%D7%9D",
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo13762902.jpg?v=1796572425",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo13762902.jpg?v=1798015200",
   "slogan": "קונדיטוריה וקייטרינג",
   "terms": "למימוש יש להציג את קוד ה-Gift Card באמצעות SMS/מייל/דף מודפס. לפרטים נוספים: 072-2202510.\nה-Gift Card ניתן למימוש בסניפי הרשת בלבד ובהתאם למגוון הקיים בסניף. למשלוחים יש להתקשר לסניף המבוקש ולתת את הקוד בטלפון."
  },
@@ -58802,7 +58828,7 @@
   "website": "https://jewishdeli.co.il",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17573766.jpg?v=1794756703",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17573766.jpg?v=1798014977",
   "slogan": "מעדניה יהודית",
   "terms": "איך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר סורוצקין ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון\".\nבעמוד התשלום ממלאים את פרטי המשלוח, לאחר מכן מסמנים באמצעי תשלום 'שלם באמצעות ביימי'\nמזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים 'ביצוע הזמנה' – ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, ניתן להוסיף עוד אמצעי תשלום או/ו שוברים נוספים\nלפרטים נוספים ניתן ליצור קשר עם בית העסק"
  },
@@ -58847,7 +58873,13 @@
    "סטרבקס",
    "xytrcex",
    "קפה בחול",
-   "סטארבקס בחול"
+   "סטארבקס בחול",
+   "חול",
+   "בחול",
+   "בחו\"ל",
+   "טיסה",
+   "טסים",
+   "טיול"
   ],
   "is_chain": false,
   "online_redeem": true,
@@ -58858,7 +58890,7 @@
   "website": "https://getaway.buyme.co.il/he/voucher/16/starbucks",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574753.jpg?v=1796631182",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574753.jpg?v=1798031005",
   "slogan": "מבית BUYME GetAway",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -63004,7 +63036,15 @@
    "פרימרק",
    "פרימארק",
    "prhnte",
-   "טולי"
+   "טולי",
+   "חול",
+   "בחול",
+   "בחו\"ל",
+   "טיסה",
+   "טסים",
+   "טיסות",
+   "חופשה",
+   "טיול"
   ],
   "is_chain": false,
   "online_redeem": true,
@@ -63015,7 +63055,7 @@
   "website": "https://getaway.buyme.co.il/he/voucher/32/primark",
   "branch_locator_url": null,
   "reservation_url": null,
-  "logo_url": "https://buyme.co.il/files/siteNewLogo17574752.jpg?v=1796826082",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo17574752.jpg?v=1798030889",
   "slogan": "מבית BUYME GetAway",
   "terms": "ניתן ליהנות מה-BUYME ברכישה אונליין באתר בית העסק.\nאיך משתמשים ב-BUYME שלך ברכישות אונליין?\nנכנסים לאתר GETAWAY BY BUYME ובוחרים את הפריטים שהכי עושים לך טוב בלב.\nמוסיפים לעגלה - ועוברים לקופה לשלב התשלום.\nשימו לב, מימוש ה-BUYME הוא במעמד התשלום, ולא ניתן לממש את המתנה בשלב בחירת הפריטים או בחלונית \"קוד קופון או גיפטקארד\".\nבעמוד התשלום לוחצים על קוד שובר מזינים את 16 הספרות שמרכיבות את קוד ה-BUYME שלך, לוחצים לתשלום- ומשלימים את ההזמנה.\nוזהו, המתנה שבחרת בדרך אלייך!\nנ.ב, אם השובר מכסה את כל הסכום, אפשר להשלים את הרכישה ללא תשלום נוסף. אם יש יתרה לתשלום, ניתן להשלים את ההפרש באמצעי תשלום אחר.\nלפרטים נוספים ניתן ליצור קשר עם בית העסק!"
  },
@@ -63331,7 +63371,7 @@
   "website": "https://www.fattal.co.il",
   "branch_locator_url": "https://www.fattal.co.il/israel",
   "reservation_url": "https://www.fattal.co.il",
-  "logo_url": "https://buyme.co.il/files/siteNewLogo1286825.jpg?v=1797332675",
+  "logo_url": "https://buyme.co.il/files/siteNewLogo1286825.jpg?v=1798038458",
   "slogan": "רשת מלונות",
   "terms": "למימוש שובר כספי-\nמימוש השובר יתבצע במעמד התשלום במלון. את החופשה ניתן להזמין באתר פתאל או דרך מרכז ההזמנות במספר 03-5110050 או 3222*\nלמימוש שובר חבילה-\nמימוש השובר יתבצע מול מרכז ההזמנות במספר 03-5110050 או 3222*. יש למסור את מספר השובר המלא\nהשובר תקף בכל מלונות פתאל בישראל בלבד. מלונות רוטשילד 22 וNYX אינם כשרים.\nלמדיניות הזמנות רשת פתאל- לחץ כאן"
  },
